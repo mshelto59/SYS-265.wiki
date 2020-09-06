@@ -1,4 +1,4 @@
-* 8/31/2020 - 
+8/31/2020 - 
 * Configured Network adapters to have proper bridgers attached in VCenter.
 * Configured Static WAN address on Firewall
 * Configured static LAN address on Win server, workstation, and Management Machine
