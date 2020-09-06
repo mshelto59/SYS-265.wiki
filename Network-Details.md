@@ -4,5 +4,5 @@
 * WAN Upstream Gateway: 10.0.17.2
 * Public Address: 10.0.17.110
 
-* Notes:
+Notes:
 * Block all updates on Win VMs.
