@@ -3,18 +3,40 @@ WKS01:
 * Purpose: General workstation.
 * LAN IP: 10.0.5.100
 
+DHCP01:
+* OS: Win Server Core 2019
+* Purpose: Primary DHCP server
+* Lan IP:
+
+NMON02:
+* OS: Centos 7
+* Purpose: Network monitoring
+* LAN IP:
+* Graylog, logstash, elasticsearch installed.
+
 AD01:
 * OS: Win Server Core 2019
 * Purpose: AD, DNS server
 * LAN IP: 10.0.5.5
+* MetricBeat installed
+* SNMP Server installed
+* DHCP Failover server
+
+WEB01:
+* OS: Centos7
+* Purpose: Unsure
+* Lan IP: 
+* SNMP server enabled
 
 MGMT:
 * OS: Win Server 2019 (GUI)
 * Purpose: Managing AD01 with a GUI using Remote Administration Tools.
 * LAN IP: 10.0.5.10
+* SNMP Tools installed
 
 FW01:
 * OS: PfSense
 * Purpose: Firewall, router.
 * WAN IP: 10.0.17.110
 * LAN: 10.0.5.2
+* SNMP enabled
