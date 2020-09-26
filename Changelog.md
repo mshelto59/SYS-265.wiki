@@ -16,3 +16,9 @@
 * * Installed Greylog, logstash, elasticsearch on nmon02
 * * Installed heartbeat on nmon02 to ping AD01
 * * Installed MetricBeat on AD01
+*9/26/20 - 
+**Reset password for cent8
+**connected to LAN
+**set hostname to cent8
+**disallow root ssh
+**set ip address to 10.0.5.234
