@@ -40,3 +40,10 @@ FW01:
 * WAN IP: 10.0.17.110
 * LAN: 10.0.5.2
 * SNMP enabled
+
+Cent8:
+* OS: CentOS 8
+* Purpose: Learning CentOS 8
+* LAN IP: 10.0.5.234
+Cockpit Enabled
+SSH Enabled
