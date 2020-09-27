@@ -12,6 +12,8 @@ In order to add more machines, you must add the following format to a json file 
     `}`
 `}`
 
+restart cockpit with `sudo service cockpit restart`
+
 then install cockpit on the other machine
 
 Make sure that the authentication method you are using has a identical username and password on both machines. It is recommended to use AD in this case. If not, you can use ssh keys.
