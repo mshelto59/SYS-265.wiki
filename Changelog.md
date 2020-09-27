@@ -25,4 +25,7 @@
 * 9/27/20-
 * * Configured Cockpit on cent8
 * * Connected cent8 to domain
-* * added domain admins@mshelto.local to sudoers
+* * added domain admins@mshelto.local to sudoers on web01 and cent8
+* * Configured cockpit on web01
+* * added web01 to domain
+* * cent8 can manage web01 cockpit dashboard
