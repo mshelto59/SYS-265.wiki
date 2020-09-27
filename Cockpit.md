@@ -6,9 +6,8 @@ In order to add more machines, you must add the following format to a json file 
 `{   `
  `"192.168.2.1": {`
         `"address": "ip of other machine",`
-        `"port": 22,`
         `"visible": true,`
-        `"color": "green"`
+        `"color": "rgb(103,211,0)"`
     `}`
 `}`
 
