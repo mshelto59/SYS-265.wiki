@@ -45,5 +45,5 @@ Cent8:
 * OS: CentOS 8
 * Purpose: Learning CentOS 8
 * LAN IP: 10.0.5.234
-Cockpit Enabled
-SSH Enabled
+* Cockpit Enabled
+* SSH Enabled
