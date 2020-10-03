@@ -27,6 +27,7 @@ WEB01:
 * Purpose: Unsure
 * Lan IP: 
 * SNMP server enabled
+* cockpit enabled
 
 MGMT:
 * OS: Win Server 2019 (GUI)
@@ -47,3 +48,9 @@ Cent8:
 * LAN IP: 10.0.5.234
 * Cockpit Enabled
 * SSH Enabled
+
+Docker01:
+* OS: Ubuntu Server 18.04.5
+* Purpose: Docker containers
+* LAN IP: 10.0.5.154
+* Docker Installed
