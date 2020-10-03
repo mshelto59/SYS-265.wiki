@@ -3,15 +3,15 @@ WKS01:
 * Purpose: General workstation.
 * LAN IP: 10.0.5.100
 
-DHCP01:
+DHCP02:
 * OS: Win Server Core 2019
 * Purpose: Primary DHCP server
-* Lan IP:
+* Lan IP: 10.0.5.11
 
 NMON02:
 * OS: Centos 7
 * Purpose: Network monitoring
-* LAN IP:
+* LAN IP: 10.0.5.12
 * Graylog, logstash, elasticsearch installed.
 
 AD01:
@@ -25,7 +25,7 @@ AD01:
 WEB01:
 * OS: Centos7
 * Purpose: Unsure
-* Lan IP: 
+* Lan IP: 10.0.5.151
 * SNMP server enabled
 * cockpit enabled
 
