@@ -29,3 +29,5 @@
 * * Configured cockpit on web01
 * * added web01 to domain
 * * cent8 can manage web01 cockpit dashboard
+* 10/3/20 - 
+* * Set up docker01 with proper user, networking, and ssh permissions
