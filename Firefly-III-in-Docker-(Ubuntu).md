@@ -16,14 +16,12 @@
 `mkdir fireflyiii`
 `cd fireflyiii`
 
-4. create a docker-compose file with the specifications found at this link:
+4. create a docker-compose file with the specifications found at this link: 
+* https://github.com/mshelto59/SYS-265/blob/master/docker-compose-fireflyiii.yml
 
-5. create upload and db folders
-`mkdir upload db`
+5. create an .env file following the specifications found at this link:
 
-6. create an .env file following the specifications found at this link:
-
-7. start the container:
+6. start the container:
 `docker-compose up -d`
 
-8. Go to the ip address of the docker server. No port is needed as we are running on 80.
+7. Go to the ip address of the docker server. No port is needed as we are running on 80.
