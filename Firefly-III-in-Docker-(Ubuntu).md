@@ -20,6 +20,7 @@
 * https://github.com/mshelto59/SYS-265/blob/master/docker-compose-fireflyiii.yml
 
 5. create an .env file following the specifications found at this link:
+* https://github.com/mshelto59/SYS-265/blob/master/.env_fireflyiii
 
 6. start the container:
 `docker-compose up -d`
