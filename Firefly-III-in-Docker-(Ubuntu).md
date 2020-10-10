@@ -17,10 +17,10 @@
 `cd fireflyiii`
 
 4. create a docker-compose file with the specifications found at this link: 
-* https://github.com/mshelto59/SYS-265/blob/master/docker-compose-fireflyiii.yml
+https://github.com/mshelto59/SYS-265/blob/master/firefly-iii/docker-compose.yml
 
 5. create an .env file following the specifications found at this link:
-* https://github.com/mshelto59/SYS-265/blob/master/.env_fireflyiii
+* https://github.com/mshelto59/SYS-265/blob/master/firefly-iii/.env
 
 6. start the container:
 `docker-compose up -d`
