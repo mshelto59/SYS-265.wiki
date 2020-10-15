@@ -12,4 +12,4 @@
 
 * WEB01
 * * remove from domain with `realm leave (domain name) -U '(domain name)\(username)`
-* * 
+* NMON01
