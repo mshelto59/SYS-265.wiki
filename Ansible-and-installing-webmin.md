@@ -21,3 +21,15 @@
 * * * In the section labeled "Install supporting packages if required" replace "ntpdate" with "chrony" and delete "sntp"
 * * Run the playbook with ansible-playbook -i inventory.txt webmin.yml
 * * add port 10000 to the firewall with `ansible webmin -a "firewall-cmd --zone=public --permanent --add-port 10000/udp" -i inventory.txt`
+* * Playbook found here:
+
+* * Set up ansable on windows:
+* * On the windows machine download: https://raw.githubusercontent.com/ansible/ansible/devel/examples/scripts/ConfigureRemotingForAnsible.ps1
+* * Run it. You may need to `Unblock-File (filename)` in powershell
+* * On the Ansable machine, add a section called [windows] with the hostname. Also add a section called [windows:vars]
+* * * you can find the full inventory file here:
+
+* To intall 7zip or other programs through Chocolaty through Ansable:
+* * Make a playbook found here:
+* * run with `ansible-playbook -i inventory.txt (playbook location) --ask-pass`
+* * to uninstall, edit the playbook to have the line `state: absent` instead of `state: present`
