@@ -33,3 +33,4 @@
 * * Make a playbook found here:
 * * run with `ansible-playbook -i inventory.txt (playbook location) --ask-pass`
 * * to uninstall, edit the playbook to have the line `state: absent` instead of `state: present`
+* * You can find the playbook for windows and notpad++ here: [https://github.com/mshelto59/SYS-265/blob/master/ansible/playbooks/windows_software.yml](https://github.com/mshelto59/SYS-265/blob/master/ansible/playbooks/windows_software.yml)
