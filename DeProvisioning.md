@@ -12,10 +12,12 @@
 
 * WEB01
 * * remove from domain with `realm leave (domain name) -U '(domain name)\(username)`
-* * Delete WEB02 DNS records
-* NMON01
+* * Delete WEB01 DNS records
+* NMON02
 * * stop graylog service with `service graylog-server stop`
 * * backup graylogconfig from /etc/graylog/server/server.conf
 * * Remove from DNS
 
 * Docker01
+* * Save docker containers with docker save (container name) -o output.tar
+* * Delete DNS Records
