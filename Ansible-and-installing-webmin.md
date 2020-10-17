@@ -8,14 +8,14 @@
 * create and ssh key with `ssh-keygen`
 * Copy key to client machines with `ssh-copy-id -i ~/.ssh/id_rsa.pub username@machine`
 
-* make an inventory file with your machines in it. Simply list hostnames seperated by a newline
+* make an inventory file with your machines in it. Simply list hostnames separated by a newline
 * * To categorize hosts put [categoryName] above the wanted hostnames
 
 * You can execute commands on multiple hosts with `ansible all -a "command" -i inventory.txt`
 
 * INSTALLING WEBMIN
 * * Create a folder called roles for playbooks to be put in
-* * install playbook with `ansible-galexy install semuadmin.webin -p roles`
+* * install playbook with `ansible-galaxy install semuadmin.webin -p roles`
 * * This playbook has dependencies incompatible with CentOS 8.
 * * * go into the tasks folder and nano into webmin.yml
 * * * In the section labeled "Install supporting packages if required" replace "ntpdate" with "chrony" and delete "sntp"
@@ -29,7 +29,7 @@
 * * On the Ansable machine, add a section called [windows] with the hostname. Also add a section called [windows:vars]
 * * * you can find the full inventory file here:
 
-* To intall 7zip or other programs through Chocolaty through Ansable:
+* To install notepad++ or other programs through Chocolaty through Ansable:
 * * Make a playbook found here:
 * * run with `ansible-playbook -i inventory.txt (playbook location) --ask-pass`
 * * to uninstall, edit the playbook to have the line `state: absent` instead of `state: present`
