@@ -20,5 +20,5 @@
 
 * Docker01
 * * Save docker containers with docker save (container name) -o output.tar
-* * Note: These are too big to upload to github. I stored mine on nmon01
+* * Note: These are too big to upload to github. I stored mine on mgmt01
 * * Delete DNS Records
