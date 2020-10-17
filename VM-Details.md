@@ -3,12 +3,12 @@ WKS01:
 * Purpose: General workstation.
 * LAN IP: 10.0.5.100
 
-DHCP02:
+DHCP02:DELETED
 * OS: Win Server Core 2019
 * Purpose: Primary DHCP server
 * Lan IP: 10.0.5.11
 
-NMON02:
+NMON02: DELETED
 * OS: Centos 7
 * Purpose: Network monitoring
 * LAN IP: 10.0.5.12
@@ -22,7 +22,7 @@ AD01:
 * SNMP Server installed
 * DHCP Failover server
 
-WEB01:
+WEB01:DELETED
 * OS: Centos7
 * Purpose: Unsure
 * Lan IP: 10.0.5.151
@@ -49,8 +49,11 @@ Cent8:
 * Cockpit Enabled
 * SSH Enabled
 
-Docker01:
+Docker01:DELETED
 * OS: Ubuntu Server 18.04.5
 * Purpose: Docker containers
 * LAN IP: 10.0.5.154
 * Docker Installed
+
+AnsibleController:
+* 
