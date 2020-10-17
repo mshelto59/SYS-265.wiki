@@ -21,13 +21,13 @@
 * * * In the section labeled "Install supporting packages if required" replace "ntpdate" with "chrony" and delete "sntp"
 * * Run the playbook with ansible-playbook -i inventory.txt webmin.yml
 * * add port 10000 to the firewall with `ansible webmin -a "firewall-cmd --zone=public --permanent --add-port 10000/udp" -i inventory.txt`
-* * Playbook found here:
+* * Playbook found here: [https://github.com/mshelto59/SYS-265/blob/master/ansible/playbooks/webmin.yml](https://github.com/mshelto59/SYS-265/blob/master/ansible/playbooks/webmin.yml)
 
 * * Set up ansable on windows:
 * * On the windows machine download: https://raw.githubusercontent.com/ansible/ansible/devel/examples/scripts/ConfigureRemotingForAnsible.ps1
 * * Run it. You may need to `Unblock-File (filename)` in powershell
 * * On the Ansable machine, add a section called [windows] with the hostname. Also add a section called [windows:vars]
-* * * you can find the full inventory file here:
+* * * you can find the full inventory file here: [https://github.com/mshelto59/SYS-265/blob/master/ansible/inventory.txt](https://github.com/mshelto59/SYS-265/blob/master/ansible/inventory.txt)
 
 * To install notepad++ or other programs through Chocolaty through Ansable:
 * * Make a playbook found here:
