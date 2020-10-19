@@ -1,0 +1,1 @@
+DFS (Distributed File System) is a Windows technology that allows the admin to combine and replicate multiple SMB shares into what appears to be one. In other words, you make multiple SMB shares and DFS makes sure that they all are synced to the latest data.
