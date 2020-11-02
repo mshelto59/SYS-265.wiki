@@ -1,4 +1,3 @@
-Seaweed FS
 Description:
 	Seaweed FS is a very odd filesystem that can receive and send data using a REST API endpoints. It also has a client program. This is a tutorial on getting it set up with replication. This tutorial will not cover failover, although it is possible.
 Requirements:
